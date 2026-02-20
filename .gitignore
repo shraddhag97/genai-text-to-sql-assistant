@@ -1,0 +1,4 @@
+.env
+venv/
+nl_to_sql_env/
+__pycache__/
